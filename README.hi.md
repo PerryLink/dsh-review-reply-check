@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-review-reply-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-review-reply-check-hero-en-light.webp" width="100%" alt="dsh-review-reply-check मुख्य चित्र: समीक्षा-टिप्पणी उत्तर तालिका, टिप्पणी/उत्तर जोड़े और RR-001…RR-003 द्वारा चिह्नित अनुपस्थित कक्ष">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-hero-en-light.webp" width="100%" alt="dsh-review-reply-check मुख्य चित्र: समीक्षा-टिप्पणी उत्तर तालिका, टिप्पणी/उत्तर जोड़े और RR-001…RR-003 द्वारा चिह्नित अनुपस्थित कक्ष">
 </picture>
 
 # dsh-review-reply-check
@@ -43,11 +43,11 @@ dsh plugin --profile <name> add dsh-review-reply-check
 यह `review_reply_check` उपकरण पंजीकृत करता है और संस्करणबद्ध नियम-पैक के अंतर्गत `locator` सहित निष्कर्ष लौटाता है; जो जाँचें नहीं चल सकीं वे कारण के साथ `skipped` में लिखी जाती हैं, कभी चुपचाप पास नहीं होतीं। सब कुछ होस्ट पर: मूल नहीं बदला जाता, कोई नेटवर्क नहीं, कोई मॉडल कॉल नहीं, और प्लगइन यह तय नहीं करता कि उत्तर पर्याप्त है, संशोधन ठीक है, या पांडुलिपि स्वीकार की जानी चाहिए।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-review-reply-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-review-reply-check-flow-v5-light.svg" width="100%" alt="dsh-review-reply-check संरचना: सामग्री और नियम-पैक runTableCheck में जाते हैं; सशर्त सीढ़ी RR-001…RR-003 और समकोणीय जाँच-बेंच RR-004…RR-007 issues और skipped उत्पन्न करते हैं">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-flow-v5-light.svg" width="100%" alt="dsh-review-reply-check संरचना: सामग्री और नियम-पैक runTableCheck में जाते हैं; सशर्त सीढ़ी RR-001…RR-003 और समकोणीय जाँच-बेंच RR-004…RR-007 issues और skipped उत्पन्न करते हैं">
 </picture>
 
-![dsh-review-reply-check का असली टर्मिनल रन](docs/assets/dsh-review-reply-check-demo.gif)
+![dsh-review-reply-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 

@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-review-reply-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-review-reply-check-hero-en-light.webp" width="100%" alt="Imagen principal de dsh-review-reply-check: tabla de respuestas con pares comentario/respuesta; RR-001…RR-003 marcan las celdas que faltan">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-hero-en-light.webp" width="100%" alt="Imagen principal de dsh-review-reply-check: tabla de respuestas con pares comentario/respuesta; RR-001…RR-003 marcan las celdas que faltan">
 </picture>
 
 # dsh-review-reply-check
@@ -43,11 +43,11 @@ dsh plugin --profile <name> add dsh-review-reply-check
 Registra la herramienta `review_reply_check` y devuelve hallazgos con `locator` según un paquete de reglas versionado; las comprobaciones que no pueden ejecutarse se escriben en `skipped` con su motivo, nunca pasan en silencio. Todo ocurre en el host: el original no se modifica, no hay red, no se llama a ningún modelo y el plugin no decide si una respuesta es suficiente, si la revisión está bien hecha ni si el manuscrito debe aceptarse.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-review-reply-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-review-reply-check-flow-v5-light.svg" width="100%" alt="Estructura de dsh-review-reply-check: la tabla y el paquete de reglas entran en runTableCheck; la escalera condicional RR-001…RR-003 y el banco de comprobaciones RR-004…RR-007 producen issues y skipped">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-flow-v5-light.svg" width="100%" alt="Estructura de dsh-review-reply-check: la tabla y el paquete de reglas entran en runTableCheck; la escalera condicional RR-001…RR-003 y el banco de comprobaciones RR-004…RR-007 producen issues y skipped">
 </picture>
 
-![dsh-review-reply-check: ejecución real de terminal](docs/assets/dsh-review-reply-check-demo.gif)
+![dsh-review-reply-check: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 

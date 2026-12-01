@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-review-reply-check-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-review-reply-check-hero-zh-light.webp" width="100%" alt="dsh-review-reply-check 主图：审稿意见逐条回应表，意见与回应成对连接，RR-001…RR-003 标出缺失的栏">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-hero-zh-light.webp" width="100%" alt="dsh-review-reply-check 主图：审稿意见逐条回应表，意见与回应成对连接，RR-001…RR-003 标出缺失的栏">
 </picture>
 
 # dsh-review-reply-check
@@ -40,7 +40,7 @@ dsh plugin --profile <name> add dsh-review-reply-check
 
 ## 它是什么
 
-![dsh-review-reply-check 真实终端运行](docs/assets/dsh-review-reply-check-demo.gif)
+![dsh-review-reply-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
@@ -49,8 +49,8 @@ dsh plugin --profile <name> add dsh-review-reply-check
 它注册 `review_reply_check` 工具，按版本化规则库给出带 `locator` 的发现；无法执行的检查写进 `skipped` 并写明原因，绝不静默通过。纯主机端：不改原件、不联网、不调用模型，也不判断回应是否充分、修改是否到位或稿件是否应当录用。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-review-reply-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-review-reply-check-flow-v5-light.svg" width="100%" alt="dsh-review-reply-check 结构图：材料与规则库汇入 runTableCheck，覆盖阶梯 RR-001…RR-003 与旁路校验 RR-004…RR-007 分别产出 issues 与 skipped">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-flow-v5-light.svg" width="100%" alt="dsh-review-reply-check 结构图：材料与规则库汇入 runTableCheck，覆盖阶梯 RR-001…RR-003 与旁路校验 RR-004…RR-007 分别产出 issues 与 skipped">
 </picture>
 
 ## 三步上手

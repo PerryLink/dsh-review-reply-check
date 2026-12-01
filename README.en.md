@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-review-reply-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-review-reply-check-hero-en-light.webp" width="100%" alt="dsh-review-reply-check hero: a review-response table with comment/response pairs; RR-001…RR-003 stamp the missing cells">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-hero-en-light.webp" width="100%" alt="dsh-review-reply-check hero: a review-response table with comment/response pairs; RR-001…RR-003 stamp the missing cells">
 </picture>
 
 # dsh-review-reply-check
@@ -45,11 +45,11 @@ dsh plugin --profile <name> add dsh-review-reply-check
 It registers the `review_reply_check` tool and returns findings with a `locator` under a versioned rule pack; checks that cannot run are written into `skipped` with a reason, never passed silently. Pure host side: the original is never modified, nothing is sent over the network, no model is called, and the plugin never decides whether a response is adequate, whether the revision is sufficient, or whether the manuscript should be accepted.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-review-reply-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-review-reply-check-flow-v5-light.svg" width="100%" alt="dsh-review-reply-check structure: material and rule pack enter runTableCheck; a coverage ladder (RR-001…RR-003) and an orthogonal check bench (RR-004…RR-007) produce issues and skipped">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-flow-v5-light.svg" width="100%" alt="dsh-review-reply-check structure: material and rule pack enter runTableCheck; a coverage ladder (RR-001…RR-003) and an orthogonal check bench (RR-004…RR-007) produce issues and skipped">
 </picture>
 
-![dsh-review-reply-check: real terminal run](docs/assets/dsh-review-reply-check-demo.gif)
+![dsh-review-reply-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 
