@@ -11,7 +11,7 @@
 
 Um verificador puramente local para editores de periódicos: lê uma tabela de respostas aos comentários de revisão, aplica um pacote de regras versionado e aponta lacunas de cobertura e de rastro documental — sem alterar o original, sem rede, sem chamadas ao modelo e sem emitir veredito.
 
-Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Última verificação: DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 [Instalação](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
