@@ -12,5 +12,37 @@
     "alt": "Animated dsh-review-reply-check terminal session",
     "caption": "Illustrative mockup: The same run, assembled line by line.",
     "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-review-reply-check-tool-card-2026-12-13.png",
+    "kind": "tool-result-card",
+    "alt": "dsh-review-reply-check real tool-result card: the review_reply_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real review-response check report (totals: 0 errors · 1 warning · 0 references; RR-001 row 1 has an empty comment; RR-002 is not applicable and RR-004 is skipped because the status values are not configured)",
+    "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the review_reply_check tool result from a fixture session built with the plugin's real output on samples/quickstart/input/RR-001-unsafe.json (1 warning: RR-001 row 1 has an empty comment, cited to the Chinese university sci-tech journal editing standard; 2 checks skipped: RR-002 not applicable, RR-004 status values not configured). Not a mockup.",
+    "real": true,
+    "dsh_version": "dsh-v0.3.0-rc.1",
+    "captured_at": "2026-12-13T13:21:24.421Z",
+    "viewport": "1440x900",
+    "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-r/toolview-review-reply-check-20261213/session.v4.jsonl",
+    "session_id": "toolview-review-reply-check-20261213",
+    "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-r/scripts/capture-real-v3.mjs <token-url-file> toolview-review-reply-check-20261213 review_reply_check docs/assets/dsh-review-reply-check-tool-card-2026-12-13.png capture-facts.json",
+    "selectors": {
+      "tool_card": "[data-tool=\"review_reply_check\"]",
+      "card_state_ok": "[data-tool=\"review_reply_check\"][data-state=\"ok\"]",
+      "expand_turn_process": "button[data-turn-process]",
+      "expand_tool_group": "button[data-process-activity=\"tools\"]",
+      "expand_card": "[data-tool=\"review_reply_check\"] [data-disclosure-row]"
+    },
+    "assertions": [
+      "the fixture session declares exactly 1 tool call; the capture targets its single [data-tool=\"review_reply_check\"] card",
+      "card data-state == \"ok\" (data-variant \"others\")",
+      "card innerText contains \"review_reply_check\" and the absolute sample path",
+      "output section is the tool's real render() text, starting with \"# dsh-review-reply-check 检查结果\"",
+      "output contains \"统计：错误 0 · 提示 1 · 参考 0\", \"## 差异明细\" and \"### warn（1 条）\"",
+      "output contains \"`RR-001` [第1行 · 字段 comment] 第 1 行「comment」为空\" and its journal-editing-standard citation",
+      "output contains \"以下 2 项检查未执行\", \"`RR-002`\" (not applicable) and \"`RR-004`：规则库未配置 values\", plus the disclaimer",
+      "zero page errors; viewport 1440x900; PNG ≤ 400 KB"
+    ],
+    "image_sha256": "bbb141c533fbcb05aae4d5edaf4063e32b415472681cb70068f649e7f156bbe8",
+    "image_bytes": 104151
   }
 ]

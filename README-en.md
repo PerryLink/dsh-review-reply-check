@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-hero-en-light.webp" width="100%" alt="dsh-review-reply-check hero: a review-response table with comment/response pairs; RR-001…RR-003 stamp the missing cells">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-tool-card-2026-12-13.png" width="100%" alt="dsh-review-reply-check real tool-result card: the review_reply_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real review-response check report (totals: 0 errors · 1 warning · 0 references; RR-001 row 1 has an empty comment; RR-002 is not applicable and RR-004 is skipped because the status values are not configured)">
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>review_reply_check</code> tool result — the absolute path of the sample review-response table as input and the tool's genuine Markdown check report as output (totals: 0 errors · 1 warning · 0 references; RR-001: row 1 has an empty comment; RR-002 is not applicable because no row meets its condition, and RR-004 is skipped because the status values are not configured). The session is a fixture built from the real tool output and loaded by the host, not a mockup.</sub>
 
 # dsh-review-reply-check
 
-Current version `0.2.17`.
+Current version `0.2.18`.
 
 **Check every review comment gets an answer — and that the paper trail says what changed and where.**
 
@@ -344,6 +343,8 @@ pnpm pack
 ```
 
 The plugin is **data-only**: `src/model.ts` declares the table shape, the shared kit supplies the reader and the check engine, and the rule pack declares every check. `src/shared/` is copied in from `../_shared`, not imported — re-run the sync command above after every shared change.
+
+The README hero is now a **real tool-result-card screenshot**, `docs/assets/dsh-review-reply-check-tool-card-2026-12-13.png`: the tool's genuine output on the shipped `samples/quickstart` sample was turned by `make-session.mjs` into a host-validated v4 session fixture, rendered by the DSH v0.3.0-rc.1 Web UI in an isolated `DSH_HOME`, and captured with Playwright (2026-12-13; capture pipeline: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md); this batch's specs / fixtures / facts / assertions are archived under `00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-r/`). The generated older hero, flow and demo images stay in `docs/assets/` for external links.
 
 The README images are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) and are safe to re-run: `python scripts/gen-readme-assets.py`.
 

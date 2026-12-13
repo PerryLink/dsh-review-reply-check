@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-hero-en-light.webp" width="100%" alt="Imagen principal de dsh-review-reply-check: tabla de respuestas con pares comentario/respuesta; RR-001…RR-003 marcan las celdas que faltan">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-tool-card-2026-12-13.png" width="100%" alt="Tarjeta real del resultado de dsh-review-reply-check: la llamada review_reply_check expandida en la interfaz web de DeepSeek Harness, con sus argumentos de entrada y el informe de comprobación de la respuesta a la revisión (totales: 0 errores · 1 aviso · 0 referencias; RR-001 fila 1 tiene comment vacío; RR-002 no aplica y RR-004 se omite porque los valores de status no están configurados)">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): representación de la interfaz web del resultado de <code>review_reply_check</code> — la ruta absoluta de la tabla de respuestas de muestra como entrada y el informe Markdown real de la herramienta como salida (totales: 0 errores · 1 aviso · 0 referencias; RR-001: la fila 1 tiene comment vacío; RR-002 no aplica porque ninguna fila cumple su condición y RR-004 se omite porque los valores de status no están configurados). La sesión es un fixture construido a partir de la salida real de la herramienta y cargado por el host, no un mockup.</sub>
 
 # dsh-review-reply-check
+
+Versión actual `0.2.18`.
 
 **Compruebe que cada comentario de revisión reciba respuesta — y que el rastro documental diga qué se cambió y dónde.**
 
@@ -342,6 +343,8 @@ pnpm pack
 ```
 
 El plugin es **solo datos**: `src/model.ts` declara la forma de la tabla, el kit compartido aporta el lector y el motor de comprobación, y el paquete de reglas declara cada comprobación. `src/shared/` se copia desde `../_shared`, no se importa — vuelva a ejecutar el comando de sincronización tras cada cambio compartido.
+
+El hero del README es ahora una **captura real de la tarjeta de resultado de la herramienta**, `docs/assets/dsh-review-reply-check-tool-card-2026-12-13.png`: la salida real de la herramienta sobre la muestra incluida en `samples/quickstart` se convirtió con `make-session.mjs` en una sesión fixture v4 validada por el host, la renderizó la interfaz web de DSH v0.3.0-rc.1 en un `DSH_HOME` aislado y se capturó con Playwright (2026-12-13; tubería de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md); los spec / fixtures / facts / aserciones de este lote están archivados en `00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-r/`). Los banners hero antiguos generados, el diagrama de flujo y las imágenes de demostración permanecen en `docs/assets/` para enlaces externos.
 
 Las imágenes del README se generan programáticamente con [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) y se pueden volver a ejecutar: `python scripts/gen-readme-assets.py`.
 

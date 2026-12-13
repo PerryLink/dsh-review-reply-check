@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-hero-zh-light.webp" width="100%" alt="dsh-review-reply-check 主图：审稿意见逐条回应表，意见与回应成对连接，RR-001…RR-003 标出缺失的栏">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-tool-card-2026-12-13.png" width="100%" alt="dsh-review-reply-check 真实工具结果卡片：DeepSeek Harness Web UI 中 review_reply_check 工具调用展开后的输入参数与工具真实返回的审稿回应核对报告（统计：错误 0 · 提示 1 · 参考 0；RR-001 第 1 行「comment」为空；RR-002 因无匹配行不适用、RR-004 因 status 取值未配置进入未执行清单）">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>review_reply_check</code> 工具结果的真实渲染——输入是样例审稿回应表的绝对路径，输出是工具真实返回的 Markdown 核对报告（统计：错误 0 · 提示 1 · 参考 0；RR-001：第 1 行「comment」为空；RR-002 因材料中没有满足条件的行不适用、RR-004 因「status」取值未配置进入未执行清单）。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-review-reply-check
 
-当前版本 `0.2.17`。
+当前版本 `0.2.18`。
 
 **逐条核对审稿意见的回应覆盖与修改痕迹，把「哪一行、哪一栏、差什么」列成清单。**
 
@@ -344,6 +343,8 @@ pnpm pack
 ```
 
 插件是**纯数据驱动**的：`src/model.ts` 声明表格形状，共享套件提供读取器与检查引擎，规则库声明每一条检查。`src/shared/` 是从 `../_shared` 复制进来的共享件，不是外部依赖——每次改动共享件后都要重跑上面的同步命令。
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-review-reply-check-tool-card-2026-12-13.png`：工具在 `samples/quickstart` 自带样例上的真实输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)，本批 spec / fixture / facts / 断言归档在 `00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-r/`）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow），可重复执行：`python scripts/gen-readme-assets.py`。
 
