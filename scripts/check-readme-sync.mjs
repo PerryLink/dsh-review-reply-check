@@ -1,13 +1,13 @@
 // README sync gate: every README must carry the same number of `## ` sections
 // as the English source, state the published install command, and contain
 // every configuration-table key. Section headings may be translated; the
-// English file (README.en.md) is the source of truth.
+// English file (README-en.md) is the source of truth.
 import { readFileSync, existsSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)))
-const FILES = ['README.en.md', 'README.md']
+const FILES = ['README-en.md', 'README.md']
 const INSTALL_COMMAND = 'dsh plugin --profile <name> add dsh-review-reply-check'
 
 const failures = []
