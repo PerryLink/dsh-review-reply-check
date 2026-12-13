@@ -7,7 +7,7 @@
 
 # dsh-review-reply-check
 
-Current version `0.2.16`.
+Current version `0.2.17`.
 
 **Check every review comment gets an answer — and that the paper trail says what changed and where.**
 
@@ -49,9 +49,9 @@ It registers the `review_reply_check` tool and returns findings with a `locator`
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-flow-v5-light.svg" width="100%" alt="dsh-review-reply-check structure: material and rule pack enter runTableCheck; a coverage ladder (RR-001…RR-003) and an orthogonal check bench (RR-004…RR-007) produce issues and skipped">
 </picture>
 
-![dsh-review-reply-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-demo.gif)
+![dsh-review-reply-check: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 ## Three-step setup
 

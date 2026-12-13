@@ -47,9 +47,9 @@ Registra a ferramenta `review_reply_check` e devolve achados com `locator` segun
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-review-reply-check: a tabela e o pacote de regras entram em runTableCheck; a escada condicional RR-001…RR-003 e o banco de verificações RR-004…RR-007 produzem issues e skipped">
 </picture>
 
-![dsh-review-reply-check: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-demo.gif)
+![dsh-review-reply-check: mockup ilustrativo (saída real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-demo.gif)
 
-*Repetição animada de uma execução real registrada neste repositório.*
+*Mockup ilustrativo: quadros animados renderizados a partir da saída real do comando neste repositório (não é uma captura de tela).*
 
 ## Instalação em três passos
 

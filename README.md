@@ -7,7 +7,7 @@
 
 # dsh-review-reply-check
 
-当前版本 `0.2.16`。
+当前版本 `0.2.17`。
 
 **逐条核对审稿意见的回应覆盖与修改痕迹，把「哪一行、哪一栏、差什么」列成清单。**
 
@@ -40,9 +40,9 @@ dsh plugin --profile <name> add dsh-review-reply-check
 
 ## 它是什么
 
-![dsh-review-reply-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-demo.gif)
+![dsh-review-reply-check 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-review-reply-check` 读取一份审稿意见逐条回应表——稿件表头加每条意见一行——核对这份台账自身的覆盖完整性与留痕：每条意见的意见内容是否已抄录、凡填了意见内容的行是否都有作者回应、回应是否写明修改说明与修改位置、每行的处理状态是否取自你配置的状态口径、回应日期是否落在表内写明的返修期限之内、表头是否声明稿件编号与审稿轮次、意见序号是否重复。
 

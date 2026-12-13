@@ -47,9 +47,9 @@ dsh plugin --profile <name> add dsh-review-reply-check
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-flow-v5-light.svg" width="100%" alt="dsh-review-reply-check संरचना: सामग्री और नियम-पैक runTableCheck में जाते हैं; सशर्त सीढ़ी RR-001…RR-003 और समकोणीय जाँच-बेंच RR-004…RR-007 issues और skipped उत्पन्न करते हैं">
 </picture>
 
-![dsh-review-reply-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-demo.gif)
+![dsh-review-reply-check का इलस्ट्रेटिव टर्मिनल-आउटपुट रेंडर](https://raw.githubusercontent.com/PerryLink/dsh-review-reply-check/main/docs/assets/dsh-review-reply-check-demo.gif)
 
-*इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
+*इलस्ट्रेटिव मॉकअप: इस रिपॉज़िटरी में असली कमांड आउटपुट से रेंडर किए गए एनिमेटेड फ़्रेम (स्क्रीनशॉट नहीं)।*
 
 ## तीन चरणों में शुरुआत
 
