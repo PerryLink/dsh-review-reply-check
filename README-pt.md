@@ -6,7 +6,7 @@
 
 # dsh-review-reply-check
 
-Versão atual `0.2.18`.
+Versão atual `0.2.19`.
 
 **Garanta que cada comentário de revisão receba resposta — e que o rastro documental diga o que mudou e onde.**
 
@@ -90,9 +90,12 @@ Registra a ferramenta `review_reply_check` e devolve achados com `locator` segun
    node samples/quickstart/run.mjs --check
    ```
 
-   ```
+   ```text
+   $ node samples/quickstart/run.mjs --check
    review_reply_check: 1 issue(s) — error 0, warn 1, info 0
    skipped: 2
+   golden samples/quickstart/expected/result.json matches
+   quickstart ok
    ```
 
    O exemplo está em `samples/quickstart/input/`, a saída esperada em `samples/quickstart/expected/result.json` e a captura em `docs/assets/quickstart.png`.

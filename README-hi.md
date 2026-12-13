@@ -6,7 +6,7 @@
 
 # dsh-review-reply-check
 
-वर्तमान संस्करण `0.2.18`।
+वर्तमान संस्करण `0.2.19`।
 
 **हर समीक्षा टिप्पणी का उत्तर सुनिश्चित करें — और यह भी कि अभिलेख बताए कि क्या बदला और कहाँ बदला।**
 
@@ -90,9 +90,12 @@ dsh plugin --profile <name> add dsh-review-reply-check
    node samples/quickstart/run.mjs --check
    ```
 
-   ```
+   ```text
+   $ node samples/quickstart/run.mjs --check
    review_reply_check: 1 issue(s) — error 0, warn 1, info 0
    skipped: 2
+   golden samples/quickstart/expected/result.json matches
+   quickstart ok
    ```
 
    नमूना `samples/quickstart/input/` में, अपेक्षित आउटपुट `samples/quickstart/expected/result.json` में और स्क्रीनशॉट `docs/assets/quickstart.png` में है।

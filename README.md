@@ -6,7 +6,7 @@
 
 # dsh-review-reply-check
 
-当前版本 `0.2.18`。
+当前版本 `0.2.19`。
 
 **逐条核对审稿意见的回应覆盖与修改痕迹，把「哪一行、哪一栏、差什么」列成清单。**
 
@@ -90,9 +90,12 @@ dsh plugin --profile <name> add dsh-review-reply-check
    node samples/quickstart/run.mjs --check
    ```
 
-   ```
+   ```text
+   $ node samples/quickstart/run.mjs --check
    review_reply_check: 1 issue(s) — error 0, warn 1, info 0
    skipped: 2
+   golden samples/quickstart/expected/result.json matches
+   quickstart ok
    ```
 
    样例在 `samples/quickstart/input/`，期望输出在 `samples/quickstart/expected/result.json`；截图见 `docs/assets/quickstart.png`。

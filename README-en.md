@@ -6,7 +6,7 @@
 
 # dsh-review-reply-check
 
-Current version `0.2.18`.
+Current version `0.2.19`.
 
 **Check every review comment gets an answer — and that the paper trail says what changed and where.**
 
@@ -90,9 +90,12 @@ It registers the `review_reply_check` tool and returns findings with a `locator`
    node samples/quickstart/run.mjs --check
    ```
 
-   ```
+   ```text
+   $ node samples/quickstart/run.mjs --check
    review_reply_check: 1 issue(s) — error 0, warn 1, info 0
    skipped: 2
+   golden samples/quickstart/expected/result.json matches
+   quickstart ok
    ```
 
    The sample lives in `samples/quickstart/input/`, the expected output in `samples/quickstart/expected/result.json`, and the screenshot in `docs/assets/quickstart.png`.

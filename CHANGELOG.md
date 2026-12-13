@@ -2,6 +2,17 @@
 
 ## [Unreleased]
 
+## [0.2.19] - 2026-12-14
+
+### Fixed
+
+- **`samples/quickstart/run.mjs --check` now performs the golden comparison the five READMEs promise.** The flag used to be accepted and silently ignored, so the documented command exited 0 without asserting anything. It now diffs against `samples/quickstart/expected/result.json`, prints `golden samples/quickstart/expected/result.json matches` / `quickstart ok`, and exits 1 on divergence; the new `tests/quickstart.test.ts` pins the `--json` equality and the `--check` exit code and output.
+
+### Changed
+
+- Docs: the five quickstart output blocks now show the real `--check` output (`golden samples/quickstart/expected/result.json matches` + `quickstart ok`), and the README version lines are synced to 0.2.19. No API change.
+
+
 ## [0.2.18] - 2026-12-13
 
 ### Changed
@@ -120,5 +131,4 @@
 - Five-language READMEs hold the same section count and the same configuration keys.
 - Rule pack: 7 rules across RR-001..RR-007.
 - Licensed Apache-2.0.
-
 
