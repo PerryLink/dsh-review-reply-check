@@ -182,7 +182,7 @@ Todos los parámetros ajustables viven en el esquema Schemastery de `src/config.
 | `disabledRules` | string[] | `[]` | Ids de reglas que se dejan de ejecutar; cada una aparece en `skipped` |
 | `onlyRules` | string[] | `[]` | Ejecutar solo estas reglas; vacío ejecuta todas |
 | `skipNotes` | string | `""` | Nota añadida a cada motivo de `skipped` |
-| `timeoutMs` | number | `120000` | Presupuesto de tiempo de espera cooperativo de la herramienta |
+| `maxBytes` | number | `20971520` | Límite de bytes para archivos de material y reglas |
 
 <details>
 <summary>Parámetros por regla</summary>
@@ -316,7 +316,7 @@ La comprobación es una función pura: sin red, sin llamada al modelo, leyendo e
 
 | Superficie | Estado |
 |---|---|
-| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. **`engines.dsh` se declara como `>=0.2.1-0 <0.3.0`** y el host lo aplica desde 0.2.1 |
+| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. **`engines.dsh` se declara como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0`** y el host lo aplica desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sin código nativo, sin red, sin llamada al modelo) |
 | Modo de herramienta | Funciona en `native` y `ptc`; para un directorio completo use `ptc` |
