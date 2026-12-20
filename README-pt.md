@@ -6,7 +6,7 @@
 
 # dsh-review-reply-check
 
-Versão atual `0.2.21`.
+Versão atual `0.2.22`.
 
 **Garanta que cada comentário de revisão receba resposta — e que o rastro documental diga o que mudou e onde.**
 
