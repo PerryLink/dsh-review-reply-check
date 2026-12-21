@@ -6,7 +6,7 @@
 
 # dsh-review-reply-check
 
-Current version `0.2.22`.
+Current version `0.2.23`.
 
 **Check every review comment gets an answer — and that the paper trail says what changed and where.**
 
