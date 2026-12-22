@@ -1,6 +1,6 @@
 {
   "name": "dsh-review-reply-check",
-  "version": "0.2.23",
+  "version": "0.2.24",
   "description": "DeepSeek Harness 审稿意见逐条回应离线核对插件，核查意见抄录、作者回应、修改位置留痕、返修期限与序号唯一性",
   "type": "module",
   "main": "lib/index.mjs",
