@@ -80,6 +80,7 @@ export async function readMaterial(file: string | undefined, material: string | 
  * @param config - validated configuration.
  */
 export function apply(ctx: Context, config: ConfigShape): () => void {
+  const fiberSignal = (ctx as { fiber?: { signal?: AbortSignal } }).fiber?.signal
   return ctx.tools.register(
     defineTool({
       name: TOOL_NAME,
@@ -125,12 +126,16 @@ export function apply(ctx: Context, config: ConfigShape): () => void {
       timeoutMs: config.timeoutMs,
       isConcurrencySafe: () => true,
       async execute(args, exec) {
+        const signal =
+          fiberSignal && typeof AbortSignal.any === 'function'
+            ? AbortSignal.any([fiberSignal, exec.signal])
+            : exec.signal
         const relative = args.rulesFile !== undefined && args.rulesFile.trim() !== '' ? args.rulesFile : config.rulesFile
         const [material, ruleset] = await Promise.all([
-          readMaterial(args.file, args.material, exec.signal, config.maxBytes),
+          readMaterial(args.file, args.material, signal, config.maxBytes),
           loadRulesetFile(resolvePackageFile(relative), config.maxBytes),
         ])
-        exec.signal.throwIfAborted()
+        signal.throwIfAborted()
         const input = parseMaterial(material.text, material.target)
         const only = (args.only ?? []).length > 0 ? (args.only as string[]) : config.onlyRules
         const report = runCheck(input, ruleset, {
