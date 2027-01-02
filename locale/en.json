@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Review reply check",
-    "description": "Check every review comment gets an answer — and that the paper trail says what changed and where."
+    "description": "Check every review comment gets an answer — and that the paper trail says what changed and where.",
+    "detail": "docs/MARKET-en.md"
   }
 }
